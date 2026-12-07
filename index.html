@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TutorMar · Iniciar sesión y registro</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/login.css">
+</head>
+<body>
+<input type="checkbox" id="tg">
+
+<div class="box">
+
+  <!-- ===== INICIAR SESIÓN ===== -->
+  <form class="form login" id="fl" novalidate>
+    <h1>Iniciar sesión</h1>
+    <p class="sub">Accede a tus tutorías y tu avance académico</p>
+    <div class="in"><input type="email" placeholder="Correo institucional" autocomplete="email"><span>✉️</span></div>
+    <div class="in"><input type="password" placeholder="Contraseña" autocomplete="current-password"><button type="button" class="eye" aria-label="Mostrar u ocultar contraseña">👁</button></div>
+    <div class="in"><select><option>Estudiante</option><option>Docente</option><option>Administrador</option></select><span>🎓</span></div>
+    <a class="fp" href="#">¿Olvidaste tu contraseña?</a>
+    <button class="go" type="submit">Ingresar</button>
+    <div class="alert" hidden role="alert"></div>
+  </form>
+
+  <!-- ===== REGISTRO ===== -->
+  <form class="form reg" id="fr" novalidate>
+    <h1>Crear cuenta</h1>
+    <p class="sub">Únete a la plataforma de tutorías</p>
+    <div class="in"><input type="text" placeholder="Nombres y apellidos" autocomplete="name"><span>👤</span></div>
+    <div class="in"><input type="email" placeholder="Correo institucional" autocomplete="email"><span>✉️</span></div>
+    <div class="in"><input type="password" placeholder="Contraseña (mínimo 6 caracteres)" autocomplete="new-password"><button type="button" class="eye" aria-label="Mostrar u ocultar contraseña">👁</button></div>
+    <label class="chk" id="chk"><input type="checkbox" id="terms"><span>Acepto los <button type="button" class="lk" id="openT">términos y condiciones</button></span></label>
+    <button class="go" type="submit">Registrarme</button>
+    <div class="alert" hidden role="alert"></div>
+  </form>
+
+  <!-- ===== PANEL AZUL QUE SE DESLIZA ===== -->
+  <div class="pan">
+    <span class="bb a"></span><span class="bb b"></span>
+    <div class="msg m1">
+      <h2>Bienvenido</h2>
+      <p>¿Aún no tienes cuenta? Regístrate y agenda tu primera tutoría.</p>
+      <label for="tg">Registrarme</label>
+    </div>
+    <div class="msg m2">
+      <h2>¡Qué bueno verte de nuevo!</h2>
+      <p>¿Ya tienes cuenta? Inicia sesión y continúa con tu avance.</p>
+      <label for="tg">Iniciar sesión</label>
+    </div>
+  </div>
+</div>
+
+<!-- ===== TÉRMINOS Y CONDICIONES ===== -->
+<div class="modal" id="tm" hidden>
+  <div class="doc" role="dialog" aria-modal="true" aria-labelledby="tt">
+    <header><h3 id="tt">Términos y condiciones</h3><p>Plataforma de tutorías TutorMar · Última actualización: noviembre de 2026</p></header>
+    <div class="body">
+      <h4>1. Uso de la plataforma</h4><p>TutorMar es un sistema web para coordinar tutorías académicas entre estudiantes y docentes. Al crear una cuenta te comprometes a usarla únicamente con fines educativos.</p>
+      <h4>2. Cuenta y datos personales</h4><p>Debes proporcionar información verdadera y mantener tu contraseña en reserva. Eres responsable de la actividad realizada desde tu cuenta.</p>
+      <h4>3. Tutorías y reservas</h4><p>Las reservas pueden cancelarse o reprogramarse con anticipación. La inasistencia reiterada sin aviso puede limitar nuevas reservas.</p>
+      <h4>4. Conducta y respeto</h4><p>Se espera un trato respetuoso entre estudiantes y docentes. Los comentarios y evaluaciones deben ser honestos y constructivos.</p>
+      <h4>5. Privacidad</h4><p>Tus datos se usan solo para el funcionamiento de la plataforma (agendamiento, seguimiento académico y notificaciones) y no se comparten con terceros.</p>
+      <h4>6. Cambios</h4><p>Estos términos pueden actualizarse. Si continúas usando la plataforma, aceptas la versión vigente.</p>
+    </div>
+    <footer><button type="button" class="b1" id="closeT">Cerrar</button><button type="button" class="b2" id="okT">Aceptar</button></footer>
+  </div>
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>
